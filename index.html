@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Enrollment Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Online Course Enrollment Management System</h1>
+
+        <h3>Select Department</h3>
+        <select id="department" onchange="displayData()">
+            <option value="CSE">CSE</option>
+            <option value="IT">IT</option>
+        </select>
+
+        <h3>Select Course</h3>
+        <select id="course" onchange="displayData()">
+            <option value="JavaScript">JavaScript</option>
+            <option value="React JS">React JS</option>
+            <option value="Python">Python</option>
+        </select>
+
+        <div id="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
